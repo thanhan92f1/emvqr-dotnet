@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-27
+
 ### Added
 
 - `EmvQrCode.Parse` / `TryParse`: CRC-16/CCITT-FALSE check, TLV parsing with
@@ -17,3 +19,8 @@ All notable changes to this project are documented here. The format follows
 - `VietQr`: create and parse Napas VietQR transfer codes (account or card,
   static or dynamic), `RemoveDiacritics` for transfer messages.
 - `Crc16` helpers.
+- Release workflow publishing the `.nupkg`, symbols package and SHA256SUMS
+  to GitHub releases.
+
+[Unreleased]: https://github.com/thanhan92f1/emvqr-dotnet/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/thanhan92f1/emvqr-dotnet/releases/tag/v0.1.0
